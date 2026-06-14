@@ -1,5 +1,8 @@
 # ADDAI
 
+![GitHub repo size](https://img.shields.io/github/repo-size/ADDEVO/ADDAI)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
 AI-powered project workspace managed with Claude Code.
 
 ## Getting Started
@@ -23,3 +26,7 @@ gh auth login
 2. Create a feature branch (`git checkout -b feat/my-feature`)
 3. Commit your changes
 4. Open a pull request
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
